@@ -18,7 +18,7 @@
 
 ### Connect with me:
 
-[<img align="left" alt="Gmail | Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/gmail.svg" />](mailto:syrkolbas408@gmail.com)
+[<img align="left" alt="Gmail | Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/gmail.svg" />](mailto:spikedev34@gmail.com)
 <img align="left" alt="Telegram | Telegram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/telegram.svg" /> @northsideshawty88
 <br />
 <br />
@@ -27,4 +27,3 @@
 
 <img src="https://github.r2v.ch/codewars?user=spikedev187" align="left">
 
-[vk]: https://vk.com/frontenddev13
