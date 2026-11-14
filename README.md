@@ -8,8 +8,6 @@ I design and build web products end to end — from the first interaction to a r
 Clear code, fast experiences, and the details that make products feel good to use.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@Forrest158-26A5E4?logo=telegram&logoColor=white)](https://t.me/Forrest158)
-[![GitHub](https://img.shields.io/badge/GitHub-spikedeeev-181717?logo=github&logoColor=white)](https://github.com/spikedeeev)
-
 </div>
 
 ---
