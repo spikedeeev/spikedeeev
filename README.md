@@ -2,12 +2,11 @@
 
 # Hi there 👋, I'm Ilya
 
-### Fullstack Developer · turning ideas into products
+### Frontend Developer · turning ideas into products
 
 I design and build web products end to end — from the first interaction to a reliable API.
 Clear code, fast experiences, and the details that make products feel good to use.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@Forrest158-26A5E4?logo=telegram&logoColor=white)](https://t.me/Forrest158)
 </div>
 
 ---
