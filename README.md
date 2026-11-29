@@ -7,6 +7,7 @@
 I design and build web products end to end — from the first interaction to a reliable API.
 Clear code, fast experiences, and the details that make products feel good to use.
 
+📧 **[spikedev34@gmail.com](mailto:spikedev34@gmail.com)**
 </div>
 
 ---
